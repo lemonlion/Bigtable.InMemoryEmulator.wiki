@@ -81,6 +81,8 @@
 | Direct instantiation | :white_check_mark: | InMemoryBigtable.Create() |
 | Builder API | :white_check_mark: | InMemoryBigtable.Builder() |
 | Fault injection | :white_check_mark: | Layer 3 only |
+| RPC diagnostics (RpcLog) | :white_check_mark: | Records all gRPC calls |
+| Query diagnostics (QueryLog) | :white_check_mark: | Records SQL queries |
 | State persistence | :white_check_mark: | Export/Import + auto-persist |
 | **Validation** | | |
 | Row key limits (4 KiB) | :white_check_mark: | INVALID_ARGUMENT |
