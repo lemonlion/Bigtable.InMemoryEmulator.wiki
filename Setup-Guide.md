@@ -44,10 +44,10 @@ services.UseInMemoryBigtable(options =>
     options.AddTable("events", new[] { "data" });
 
     // Optional: table with GC rules
-    options.AddTable("logs", new[] { "entries" }, gc =>
+    options.AddTable("logs", new[] { "entries" }, opts =>
     {
-        gc.MaxVersions("entries", 5);
-        gc.MaxAge("entries", TimeSpan.FromDays(30));
+        opts.MaxVersions("entries", 5);
+        opts.MaxAge("entries", TimeSpan.FromDays(30));
     });
 
     // Optional: project/instance IDs (defaults provided)
@@ -113,14 +113,14 @@ The builder pattern provides the most control.
 
 ```csharp
 using var bigtable = InMemoryBigtable.Builder()
-    .AddTable("users", new[] { "profile", "activity" }, gc =>
+    .AddTable("users", new[] { "profile", "activity" }, opts =>
     {
-        gc.MaxVersions("profile", 1);     // keep latest only
-        gc.MaxAge("activity", TimeSpan.FromDays(90));
+        opts.MaxVersions("profile", 1);     // keep latest only
+        opts.MaxAge("activity", TimeSpan.FromDays(90));
     })
-    .AddTable("events", new[] { "data" }, gc =>
+    .AddTable("events", new[] { "data" }, opts =>
     {
-        gc.MaxVersions("data", 10);
+        opts.MaxVersions("data", 10);
     })
     .ProjectId("my-project")
     .InstanceId("my-instance")
