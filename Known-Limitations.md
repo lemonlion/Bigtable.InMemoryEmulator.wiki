@@ -38,7 +38,7 @@ Tests for these features are tagged `InMemoryOnly` to skip Go emulator runs.
 | **Authorized views** | Not implemented | Future consideration |
 | **Materialized views** | Not implemented | `UNIMPLEMENTED` status returned |
 | **HBase shell compatibility** | Not implemented | Out of scope |
-| **HyperLogLogPlusPlusUniqueCount** | `UNIMPLEMENTED` | Sum/Min/Max aggregators supported |
+| **HyperLogLogPlusPlusUniqueCount** | Partial | Admin API supports creating aggregate families; AddToCell/MergeToCell still `UNIMPLEMENTED` |
 
 ## Behavioral Differences
 

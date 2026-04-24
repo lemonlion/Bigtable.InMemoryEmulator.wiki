@@ -11,7 +11,7 @@
 | DeleteFromRow | :white_check_mark: | |
 | AddToCell (Aggregation) | :white_check_mark: | Sum, Min, Max aggregators |
 | MergeToCell (Aggregation) | :white_check_mark: | Pre-computed state merge |
-| HyperLogLogPlusPlusUniqueCount | :x: | Returns UNIMPLEMENTED |
+| HyperLogLogPlusPlusUniqueCount | :warning: | Admin API table creation supported; AddToCell/MergeToCell returns UNIMPLEMENTED |
 | **Read Operations** | | |
 | ReadRows (streaming) | :white_check_mark: | Full CellChunk protocol |
 | ReadRows reversed | :white_check_mark: | Descending row key order |
@@ -61,12 +61,12 @@
 | GenerateInitialChangeStreamPartitions | :white_check_mark: | Single partition |
 | **GC Rules** | | |
 | MaxNumVersions | :white_check_mark: | Per-family |
-| MaxAge | :white_check_mark: | Per-family |
+| MaxAge | :white_check_mark: | Per-family, read-time filtering |
 | Intersection (all rules must agree) | :white_check_mark: | |
 | Union (any rule may trigger) | :white_check_mark: | |
 | Nested GC rules | :white_check_mark: | Arbitrary depth |
 | **Table Admin** | | |
-| CreateTable | :white_check_mark: | |
+| CreateTable | :white_check_mark: | Supports aggregate families (Sum, Min, Max, HllppUniqueCount) |
 | GetTable | :white_check_mark: | |
 | DeleteTable | :white_check_mark: | |
 | ListTables | :white_check_mark: | |
