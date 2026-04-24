@@ -84,6 +84,8 @@
 | RPC diagnostics (RpcLog) | :white_check_mark: | Records all gRPC calls |
 | Query diagnostics (QueryLog) | :white_check_mark: | Records SQL queries |
 | State persistence | :white_check_mark: | Export/Import + auto-persist |
+| gRPC trailing metadata | :white_check_mark: | Synthetic `server-timing`, `ResponseParams` (zone/cluster) |
+| PingAndWarm | :white_check_mark: | No-op stub |
 | **Validation** | | |
 | Row key limits (4 KiB) | :white_check_mark: | INVALID_ARGUMENT |
 | Cell value limits (100 MiB) | :white_check_mark: | INVALID_ARGUMENT |
@@ -98,6 +100,6 @@
 | Analytical store | :x: | |
 | Backups | :x: | |
 | Snapshots | :x: | |
-| Authorized views | :x: | Future |
-| Materialized views | :x: | Future |
+| Authorized views | :x: | Returns `UNIMPLEMENTED` if `authorized_view_name` is set |
+| Materialized views | :x: | Not yet in SDK 3.15.0 |
 | HBase shell compatibility | :x: | Out of scope |
