@@ -2,7 +2,7 @@
 
 ## At a Glance
 
-The Bigtable.InMemoryEmulator offers two integration layers. Each has different trade-offs.
+The InMemoryEmulator.Bigtable offers two integration layers. Each has different trade-offs.
 
 | Feature | Layer 1: InMemoryBigtableClient | Layer 3: In-Process gRPC (TestServer) |
 |---------|--------------------------------|---------------------------------------|

@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Bigtable.InMemoryEmulator uses a **3-way parity system** to validate behavioral correctness:
+The InMemoryEmulator.Bigtable uses a **3-way parity system** to validate behavioral correctness:
 
 | Target | Environment Variable | Description |
 |--------|---------------------|-------------|

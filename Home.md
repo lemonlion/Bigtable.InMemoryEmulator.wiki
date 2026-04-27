@@ -1,4 +1,4 @@
-# Bigtable.InMemoryEmulator
+# InMemoryEmulator.Bigtable
 
 A fully featured, in-process fake for the [Google Cloud Bigtable SDK for .NET](https://cloud.google.com/dotnet/docs/reference/Google.Cloud.Bigtable.V2/latest) — purpose-built for fast, reliable component and integration testing.
 
@@ -64,7 +64,7 @@ var row = await bigtable.Client.ReadRowAsync(
 ## Installation
 
 ```bash
-dotnet add package Bigtable.InMemoryEmulator
+dotnet add package InMemoryEmulator.Bigtable
 ```
 
 Requires .NET 8.0+ and Google.Cloud.Bigtable.V2 3.15.0+.

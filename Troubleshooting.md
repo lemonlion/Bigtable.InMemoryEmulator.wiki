@@ -99,7 +99,7 @@ string value = cell.Value.ToStringUtf8();
 
 If your issue isn't listed here:
 1. Check the [Known Limitations](Known-Limitations) page
-2. Search existing [GitHub Issues](https://github.com/your-org/Bigtable.InMemoryEmulator/issues)
+2. Search existing [GitHub Issues](https://github.com/your-org/InMemoryEmulator.Bigtable/issues)
 3. Open a new issue with:
    - The operation that fails
    - The error message / status code

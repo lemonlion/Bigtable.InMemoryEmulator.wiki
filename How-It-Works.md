@@ -2,7 +2,7 @@
 
 ## Architecture Overview
 
-The Bigtable.InMemoryEmulator works by hosting an **in-process gRPC server** that implements the `Bigtable.BigtableBase` gRPC service. A real `BigtableClient` (from the Google Cloud .NET SDK) is created with a `GrpcChannel` pointing at an ASP.NET Core `TestServer` — so the entire real SDK pipeline is exercised, including row assembly, retry logic, and streaming.
+The InMemoryEmulator.Bigtable works by hosting an **in-process gRPC server** that implements the `Bigtable.BigtableBase` gRPC service. A real `BigtableClient` (from the Google Cloud .NET SDK) is created with a `GrpcChannel` pointing at an ASP.NET Core `TestServer` — so the entire real SDK pipeline is exercised, including row assembly, retry logic, and streaming.
 
 ```
 Your Production Code

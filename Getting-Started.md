@@ -5,7 +5,7 @@
 Install the NuGet package:
 
 ```bash
-dotnet add package Bigtable.InMemoryEmulator
+dotnet add package InMemoryEmulator.Bigtable
 ```
 
 **Requirements:**
